@@ -39,6 +39,7 @@ def optimize_assignments(
     discount_factor: float = 0.95,
     epsilon_decay: float = 0.995,
 ):
+
     employees = build_employees(raw_employees)
     tasks = build_tasks(raw_tasks)
     env = TaskAssignmentEnv(employees, tasks)
